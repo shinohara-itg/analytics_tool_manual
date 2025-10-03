@@ -1,0 +1,59 @@
+body {
+  font-family: "Hiragino Sans", "Noto Sans JP", sans-serif;
+  margin: 40px;
+  line-height: 1.8;
+  color: #333;
+  background: #fdfdfd;
+}
+
+header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 1.8em;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+header div {
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+h2 {
+  margin-top: 50px;
+  border-left: 6px solid #0078D7; /* 青いバー */
+  padding-left: 12px;
+  font-size: 1.4em;
+  color: #222;
+}
+
+section {
+  margin-bottom: 50px;
+}
+
+img {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin: 20px 0;
+  max-width: 100%;
+  display: block;
+}
+
+.caption {
+  font-size: 0.9em;
+  color: #666;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+footer {
+  background: #eee;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+  color: #666;
+}
